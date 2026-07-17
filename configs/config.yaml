@@ -1,0 +1,26 @@
+dataset_path: dataset
+batch_size: 16
+epochs: 50
+learning_rate: 0.0003
+image_size: 224
+num_workers: 4
+model: efficientnet-b0
+classes:
+  - blocked
+  - settled
+  - spinning
+seed: 42
+val_split: 0.1
+test_split: 0.1
+use_weighted_sampler: true
+class_weighting: true
+label_smoothing: 0.05
+gradient_clip: 1.0
+patience: 50
+spinnng_confidence_threshold: 0.90
+blocked_confidence_threshold: 0.90
+settled_confidence_threshold: 0.90
+warmup_epochs: 2
+use_amp: true
+cudnn_benchmark: true
+log_dir: runs

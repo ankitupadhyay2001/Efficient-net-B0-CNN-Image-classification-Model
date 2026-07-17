@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.onnx
+*.png
+runs/
+runs_smoke/
+smoke_dataset/
+dataset/
+venv/
+model.onnx.data/
+training.log
+.vscode/
+=4.0.0
+.cache/
+testing_game_counts.csv
+
